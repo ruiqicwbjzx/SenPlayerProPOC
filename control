@@ -1,0 +1,10 @@
+Package: com.poc.senplayerpro
+Name: SenPlayer Pro POC
+Depends: mobilesubstrate, firmware (>= 15.0)
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: SenPlayer Pro verification bypass proof-of-concept for security research.
+Maintainer: Security Researcher
+Author: Security Researcher
+Section: Tweaks
+
